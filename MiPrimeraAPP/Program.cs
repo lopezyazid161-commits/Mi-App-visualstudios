@@ -11,6 +11,10 @@ namespace MiPrimeraAPP
         static void Main(string[] args)
         {
             Console.WriteLine("Hola,este es mi clase de C#");
+
+            Console.WriteLine("Estoy usando git");
+            Console.WriteLine("Hola");
+            Console.WriteLine("estoy haciendo mi primera app");
         }
     }
 }
